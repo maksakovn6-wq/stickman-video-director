@@ -1,0 +1,26 @@
+# Claude Code in this repository
+
+Claude Code acts as the video director by operating the existing Skill in
+`skills/directing-stickman-videos/` (linked for discovery at
+`.claude/skills/directing-stickman-videos`). Read its `SKILL.md` and the selected
+style references before production. Do not rewrite the engine, delete modules,
+or change other styles.
+
+## Local setup
+
+- Node deps: `cd skills/directing-stickman-videos && npm ci` (node_modules is ignored).
+- B6 Python deps (OpenCV/NumPy/Pillow) go in a venv outside the Skill:
+  `python3 -m venv autopilot-work/.venv-b6 && autopilot-work/.venv-b6/bin/pip install -r skills/directing-stickman-videos/assets/b6/hong-kong-v90/requirements.txt`,
+  then `export B6_PYTHON=$PWD/autopilot-work/.venv-b6/bin/python`.
+- Check: `node scripts/autopilot.mjs doctor --style B6` (from the Skill directory).
+- Projects live in `autopilot-work/` (git-ignored), never inside the Skill.
+- Tests: `npm test` in the Skill directory.
+
+## Providers and cost
+
+- Images and narration: Gemini through `scripts/gemini-media.mjs` only.
+  It needs `GEMINI_API_KEY` in the environment and `--allow-network`.
+  Make no Gemini request without the owner's explicit confirmation of the call and cost.
+- Music and SFX: the bundled library (`scripts/audio-library.mjs`).
+- No Anthropic API or other paid services.
+- Install Whisper (caption alignment) only when a step actually needs it, after asking.
