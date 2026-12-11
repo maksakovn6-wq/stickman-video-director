@@ -1,0 +1,14 @@
+{
+ "_note": "Images matched to TZ section 6 by viewing each one. Crops are taken from the listed source images; no new images generated.",
+ "1":  {"main": "1000027863", "what": "Capone extreme close-up with cigar and smoke"},
+ "2":  {"main": "1000027864", "what": "Chicago 1920s night street, hotel marquee, wet cobbles, steam from a grate"},
+ "3":  {"main": "1000027865", "alt": "1000027860", "what": "Lustig walking down the hotel corridor (from behind); on the name: Lustig portrait with hat in the lobby"},
+ "4":  {"main": "1000027866", "crop_B": "1000027866 left half (Lustig)", "alt": "1000027862", "what": "Meeting at the desk: wide + crop on Lustig; 1000027862 (Lustig behind Capone, cash on the table) as an extra plan"},
+ "5":  {"main": "1000027867", "crop": "1000027863 hand with cigar and ring", "what": "Capone squinting in half-shadow; insert of the cigar hand on 'согласился'"},
+ "6":  {"main": "1000027868", "what": "Macro: ring hand on cash stacks, green lamp"},
+ "7":  {"main": "1000027869", "what": "Lustig at the safe-deposit drawer, cold vault light"},
+ "8":  {"main": "1000027870", "what": "Calendar (May 1925), wall clock, light beam, hotel room"},
+ "9":  {"main": "1000027871", "crops": ["1000027859 Capone face", "1000027871 cash on the desk", "1000027861 Lustig eye detail", "1000027871 guard on the left"], "what": "Lustig puts the money in front of Capone; tension crops"},
+ "10": {"main": "1000027872", "what": "Capone counts bills out to Lustig"},
+ "11": {"main": "1000027873", "flashback": "1000027869 (cold desaturated)", "crop": "1000027873 cash going into the pocket", "what": "Lustig half-smile close-up; flashback of the safe; final cash-in-pocket insert"}
+}

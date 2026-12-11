@@ -16,6 +16,14 @@ or change other styles.
 - Projects live in `autopilot-work/` (git-ignored), never inside the Skill.
 - Tests: `npm test` in the Skill directory.
 
+## Default video format (owner-approved 2026-12-11)
+
+Build the owner's new videos in the «Капоне» format unless they ask for something else:
+a living noir 9:16 Short from the owner's own images, owner's cloned voice (variant A), the owner's music re-cut to the text,
+2.5D depth camera + atmosphere + film look, titles at y≈1245 and word-highlight subtitles at y≈1470.
+Recipe, fixed scripts, per-video files and setup: `formats/capone-noir-short/README.md`.
+Agree the script and image mapping with the owner and wait for «запускай» before any production run.
+
 ## Providers and cost
 
 - Images and narration: Gemini through `scripts/gemini-media.mjs` only.
